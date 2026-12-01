@@ -1,0 +1,105 @@
+้<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สร้างบัญชีผู้ใช้ใหม่</title>
+</head>
+<body>
+<img src="https://1000logos.net/wp-content/uploads/2021/06/Discord-logo.png" alt="Discord Logo" width="120">
+      <!---  หัวข้อฟอร์ม --->
+      <h1>สร้างบัญชีผู้ใช้ใหม่</h1>
+      <form>
+       <!-- ข้อมูลบัญชีผู้ใช้ -->
+      <fieldset>
+      <p>
+        <label for="email">อีเมล <span style="color: #f23f42;">*</span></label><br>
+        <input type="email" id = "email" name = "email" size= "40"
+          placeholder="name@gmail.com" required autocomplete="email">
+      </p>
+      <p>
+        <label for="displayname">ชื่อที่แสดง</label><br>
+        <input type="text" id="displayname" name="displayname" size="40"
+          placeholder=" คุณสามารถใช้อักษรพิเศษและ Emoji ได้" maxlength="32">
+      </p>
+      <p>
+        <label for="username">ชื่อผู้ใช้ <span style="color: #f23f42;">*</span></label><br>
+        <input type="text" id="username" name="username" size="40"
+          placeholder="เช่น friend "
+          required minlength="2" maxlength="32"
+          pattern="[a-zA-Z0-9_.]+"
+          title="ใช้ได้เฉพาะ a-z, A-Z, 0-9, _ และ . ความยาว 2-32 ตัว">
+      </p>
+      <p>
+        <label for = "password"> รหัสผ่าน <span style="color: #f23f42;">*</span></label><br>
+        <input type="password" id="password" name="password"
+          placeholder= " อย่างน้อย 8 ตัวอักษร "
+          required minlength="8" autocomplete="new-password">
+        </p>
+      <!-- select: เลือกวัน เดือน ปี -->
+      <p>
+        <label>วันเกิด <span style="color: #f23f42;">*</span></label><br>
+        <select name="day" required>
+          <option value="">วัน</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="1">6</option>
+          <option value="2">7</option>
+          <option value="3">8</option>
+          <option value="4">9</option>
+          <option value="5">10</option>
+        </select>
+        <select name="month" required>
+          <option value="">เดือน</option>
+          <option value="1">มกราคม</option>
+          <option value="2">กุมภาพันธ์</option>
+          <option value="3">มีนาคม</option>
+          <option value="4">เมษายน</option>
+          <option value="5">พฤษภาคม</option>
+          <option value="6">มิถุนายน</option>
+          <option value="7">กรกฎาคม</option>
+          <option value="8">สิงหาคม</option>
+          <option value="9">กันยายน</option>
+          <option value="10">ตุลาคม</option>
+          <option value="11">พฤศจิกายน</option>
+          <option value="12">ธันวาคม</option>
+        </select>
+        <select name="year" required>
+          <option value="">ปี</option>
+          <option value="2005">2005</option>
+          <option value="2006">2006</option>
+          <option value="2007">2007</option>
+          <option value="2008">2008</option>
+        </select>
+      </p>
+      <!-- ตัวเลือกไม่บังคับ -->
+      <p>
+        <input type="checkbox" id="newsletter" name="newsletter">
+        <label for="newsletter">
+          (ไม่บังคับ) ส่งอีเมลอัปเดต เคล็ดลับ และข้อเสนอพิเศษจาก<br>
+          Discord ให้ฉัน เราติดตามการเปิดอีเมลและการคลิกเพื่อดูว่า<br>
+          อะไรมีประโยชน์
+        </label>
+      </p>
+      <p>
+        <small>
+          เมื่อคลิก "สร้างบัญชี" แสดงว่าคุณยอมรับ <a href="#"style="color: #00a8fc; text-decoration: none;">ข้อตกลงในการให้บริการ</a> และคุณ<br>
+          ได้อ่าน <a href="#"style="color: #00a8fc; text-decoration: none;">นโยบายความเป็นส่วนตัว</a> ของ Discord แล้ว
+        </small>
+      </p>
+    <br>
+
+    <!-- ปุ่มดำเนินการ -->
+    <p>
+      <button type="submit" style="width: 315px; padding: 12px; font-size: 16px; color: #ffffff; background-color: #5865f2; border: none; border-radius: 6px; cursor: pointer;">สร้างบัญชี</button>
+    </p>
+    <p>
+      <a href="#"style="color: #94a6ff; text-decoration: none;">มีบัญชีอยู่แล้วใช่ไหม เข้าสู่ระบบ</a>
+    </p>
+  </form>
+
+</body>
+</html>
